@@ -28,7 +28,7 @@ dependencyResolutionManagement {
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-rootProject.name = "1AN"
+rootProject.name = "OneAN"
 include(":app")
 include(":baseline-profile")
 include(":core-metadata")
